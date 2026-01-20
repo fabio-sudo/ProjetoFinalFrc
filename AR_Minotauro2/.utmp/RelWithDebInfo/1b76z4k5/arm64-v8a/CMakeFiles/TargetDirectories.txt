@@ -1,0 +1,5 @@
+C:/Users/Admin/Downloads/AR-main/AR-main/AR_Minotauro/.utmp/RelWithDebInfo/1b76z4k5/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/Admin/Downloads/AR-main/AR-main/AR_Minotauro/.utmp/RelWithDebInfo/1b76z4k5/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/Admin/Downloads/AR-main/AR-main/AR_Minotauro/.utmp/RelWithDebInfo/1b76z4k5/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/Admin/Downloads/AR-main/AR-main/AR_Minotauro/.utmp/RelWithDebInfo/1b76z4k5/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/Admin/Downloads/AR-main/AR-main/AR_Minotauro/.utmp/RelWithDebInfo/1b76z4k5/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

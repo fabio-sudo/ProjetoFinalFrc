@@ -1,0 +1,10 @@
+# ninja log v5
+56	3996	7845057578513570	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	e009eeff2e128953
+71	4051	7845057579150634	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	e538fb1695f6ce14
+12	4086	7845057579362636	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	d87d13902b191f18
+89	4127	7845057579964622	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	2102c39d02a1b13
+24	4266	7845057581375006	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	9b42a8ce7458f717
+113	4525	7845057584015522	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	78a18b366f10b5cc
+39	4627	7845057585015154	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	9a3348b841660e8e
+1	4789	7845057586620684	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	93b3e51d070b386e
+4790	5028	7845057589126323	C:/Users/Admin/Downloads/ARSenai/AR_Minotauro2/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/2n19142e/obj/arm64-v8a/libgame.so	6894e948dbfcb37a

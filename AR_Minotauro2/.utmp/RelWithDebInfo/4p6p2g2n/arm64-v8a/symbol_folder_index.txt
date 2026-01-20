@@ -1,0 +1,1 @@
+C:\Users\Admin\Desktop\AR\AR_Minotauro\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\4p6p2g2n\obj\arm64-v8a
